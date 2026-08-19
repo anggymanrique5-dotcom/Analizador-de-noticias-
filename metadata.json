@@ -1,0 +1,6 @@
+{
+  "name": "Analizador de Noticias Internacionales",
+  "description": "Herramienta para recopilar, analizar y sintetizar noticias internacionales por país, actores, causas, consecuencias e impacto geopolítico.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
